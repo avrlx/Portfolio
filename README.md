@@ -15,10 +15,6 @@ Just the web basics:
 - HTML
 - CSS
 
-## 🌸 See it for yourself
-
-No setup needed — open [`index.html`](index.html) in your browser and have a look around.
-
 ---
 
 Made with a little creativity and lots of 💖
